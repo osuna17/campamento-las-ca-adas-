@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campamento las cañadas - Lobby</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .section {
+      background-color: rgba(0, 0, 0, 0.55);
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    a {
+      color: #00ff99;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button, .whatsapp-btn {
+      background-color: #25D366;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.2s, background-color 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    button:hover, .whatsapp-btn:hover {
+      background-color: #1ebe5a;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 10px;
+      font-size: 14px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    iframe {
+      border: 0;
+      width: 90%;
+      height: 350px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bienvenido al Campamento Las Cañadas 🌲</h1>
+    <p>Tu aventura comienza aquí</p>
+  </header>
+
+  <div class="section">
+    <h2>📍 Ubicaciones dentro del campamento</h2>
+    <ul>
+      <li><a href="https://maps.app.goo.gl/mBQpvCmCXTbPGynK8" target="_blank">Alberca De Olas🌊</a></li>
+      <li><a href="https://maps.app.goo.gl/wUGd3y7upgnFJCmh9" target="_blank">Alberca De Trampolín 🏊</li>
+      <li><a href="https://maps.app.goo.gl/3E57yds5A2F6zKVPA" target="_blank">Alberca De Cascada🏊</a></li>
+      <li><a href="https://maps.app.goo.gl/3E57yds5A2F6zKVPA" target="_blank">Canopy Tour🌉️</a></li>
+      <li><a href="https://maps.app.goo.gl/SHfMxQAwAz3BNjEdA" target="_blank">Lago🛶</a></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>🗺️ Mapa general del campamento</h2>
+    <!-- Inserta tu mapa de Google aquí -->
+    <iframe 
+      src="https://maps.app.goo.gl/kFCEA1N395qmLnqc6" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <div class="section">
+    <h2>🪵 Solicita mesa o leña</h2>
+    <p>Puedes reservar una mesa o pedir leña directamente desde WhatsApp:</p>
+    <a href="https://wa.me/526462102586">📞 Solicitar por WhatsApp</a>
+  </div>
+
+  <div class="section">
+    <h2>🍴 Menú Del Restaurante La Troja</h2>
+    <p>Descubre nuestros platillos locales y bebidas naturales.</p>
+    <button onclick="window.location.href='menu.html'">Ver Menú</button>
+    <br>
+    <a href="https://wa.me/526461168379" target="_blank" class="whatsapp-btn">🛎️ Pedir por WhatsApp</a>
+  </div>
+
+  <footer>
+    <p>© campamento las cañadas | Atención al cliente</p>
+    <a href="https://wa.me/526462102586" target="_blank" class="whatsapp-btn">💬 Contactar por WhatsApp</a>
+  </footer>
+
+</body>
+</html>
